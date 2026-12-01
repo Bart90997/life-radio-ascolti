@@ -459,14 +459,20 @@
         "22": 1
       },
       "updatedAt": "2026-11-30T22:09:01+01:00"
+    },
+    "2026-12-01": {
+      "hours": {
+        "11": 1
+      },
+      "updatedAt": "2026-12-01T11:36:45+01:00"
     }
   },
   "last": {
-    "date": "2026-11-30",
-    "hour": 22,
+    "date": "2026-12-01",
+    "hour": 11,
     "connections": 1,
-    "recordedAt": "2026-11-30T22:09:01+01:00",
-    "nowplaying": "AC/DC - Highway To Hell",
+    "recordedAt": "2026-12-01T11:36:45+01:00",
+    "nowplaying": "GIANNA NANNINI - Ricominciassimo",
     "reason": "scheduled"
   },
   "demo": false
