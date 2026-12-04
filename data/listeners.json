@@ -484,14 +484,20 @@
         "17": 1
       },
       "updatedAt": "2026-12-04T17:49:45+01:00"
+    },
+    "2026-12-05": {
+      "hours": {
+        "0": 1
+      },
+      "updatedAt": "2026-12-05T00:45:02+01:00"
     }
   },
   "last": {
-    "date": "2026-12-04",
-    "hour": 17,
+    "date": "2026-12-05",
+    "hour": 0,
     "connections": 1,
-    "recordedAt": "2026-12-04T17:49:45+01:00",
-    "nowplaying": "U2 - FIREFLIES",
+    "recordedAt": "2026-12-05T00:45:02+01:00",
+    "nowplaying": "ELISA - Vivere Tutte Le Vite",
     "reason": "scheduled"
   },
   "demo": false
