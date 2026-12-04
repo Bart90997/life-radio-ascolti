@@ -477,14 +477,20 @@
         "12": 1
       },
       "updatedAt": "2026-12-03T12:13:39+01:00"
+    },
+    "2026-12-04": {
+      "hours": {
+        "8": 1
+      },
+      "updatedAt": "2026-12-04T08:43:33+01:00"
     }
   },
   "last": {
-    "date": "2026-12-03",
-    "hour": 12,
+    "date": "2026-12-04",
+    "hour": 8,
     "connections": 1,
-    "recordedAt": "2026-12-03T12:13:39+01:00",
-    "nowplaying": "LEMTOM - BANCROFT",
+    "recordedAt": "2026-12-04T08:43:33+01:00",
+    "nowplaying": "ADELE - Set Fire To The Rain",
     "reason": "scheduled"
   },
   "demo": false
