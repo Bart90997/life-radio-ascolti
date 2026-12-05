@@ -489,17 +489,18 @@
       "hours": {
         "0": 1,
         "8": 1,
-        "17": 1
+        "17": 1,
+        "23": 1
       },
-      "updatedAt": "2026-12-05T17:59:29+01:00"
+      "updatedAt": "2026-12-05T23:59:50+01:00"
     }
   },
   "last": {
     "date": "2026-12-05",
-    "hour": 17,
+    "hour": 23,
     "connections": 1,
-    "recordedAt": "2026-12-05T17:59:29+01:00",
-    "nowplaying": "883 - Nord Sud Ovest Est",
+    "recordedAt": "2026-12-05T23:59:50+01:00",
+    "nowplaying": "BIAGIO ANTONACCI FT. SAYF - SPIRITUALé",
     "reason": "scheduled"
   },
   "demo": false
