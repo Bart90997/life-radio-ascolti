@@ -487,17 +487,18 @@
     },
     "2026-12-05": {
       "hours": {
-        "0": 1
+        "0": 1,
+        "8": 1
       },
-      "updatedAt": "2026-12-05T00:45:02+01:00"
+      "updatedAt": "2026-12-05T08:19:05+01:00"
     }
   },
   "last": {
     "date": "2026-12-05",
-    "hour": 0,
+    "hour": 8,
     "connections": 1,
-    "recordedAt": "2026-12-05T00:45:02+01:00",
-    "nowplaying": "ELISA - Vivere Tutte Le Vite",
+    "recordedAt": "2026-12-05T08:19:05+01:00",
+    "nowplaying": "FRANCESCO GABBANI - FRANCESCO GABBANI",
     "reason": "scheduled"
   },
   "demo": false
