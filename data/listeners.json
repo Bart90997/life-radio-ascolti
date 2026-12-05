@@ -488,17 +488,18 @@
     "2026-12-05": {
       "hours": {
         "0": 1,
-        "8": 1
+        "8": 1,
+        "17": 1
       },
-      "updatedAt": "2026-12-05T08:19:05+01:00"
+      "updatedAt": "2026-12-05T17:59:29+01:00"
     }
   },
   "last": {
     "date": "2026-12-05",
-    "hour": 8,
+    "hour": 17,
     "connections": 1,
-    "recordedAt": "2026-12-05T08:19:05+01:00",
-    "nowplaying": "FRANCESCO GABBANI - FRANCESCO GABBANI",
+    "recordedAt": "2026-12-05T17:59:29+01:00",
+    "nowplaying": "883 - Nord Sud Ovest Est",
     "reason": "scheduled"
   },
   "demo": false
