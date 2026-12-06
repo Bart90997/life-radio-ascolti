@@ -496,17 +496,18 @@
     },
     "2026-12-06": {
       "hours": {
-        "4": 1
+        "4": 1,
+        "14": 1
       },
-      "updatedAt": "2026-12-06T04:47:03+01:00"
+      "updatedAt": "2026-12-06T14:10:11+01:00"
     }
   },
   "last": {
     "date": "2026-12-06",
-    "hour": 4,
+    "hour": 14,
     "connections": 1,
-    "recordedAt": "2026-12-06T04:47:03+01:00",
-    "nowplaying": "OLIVIA RODRIGO - Drop Dead",
+    "recordedAt": "2026-12-06T14:10:11+01:00",
+    "nowplaying": "MANGO - Oro",
     "reason": "scheduled"
   },
   "demo": false
