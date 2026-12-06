@@ -497,17 +497,18 @@
     "2026-12-06": {
       "hours": {
         "4": 1,
-        "14": 1
+        "14": 1,
+        "22": 1
       },
-      "updatedAt": "2026-12-06T14:10:11+01:00"
+      "updatedAt": "2026-12-06T22:44:17+01:00"
     }
   },
   "last": {
     "date": "2026-12-06",
-    "hour": 14,
+    "hour": 22,
     "connections": 1,
-    "recordedAt": "2026-12-06T14:10:11+01:00",
-    "nowplaying": "MANGO - Oro",
+    "recordedAt": "2026-12-06T22:44:17+01:00",
+    "nowplaying": "BUGGLES - Video Killed The Radio Star",
     "reason": "scheduled"
   },
   "demo": false
