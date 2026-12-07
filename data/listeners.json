@@ -501,14 +501,20 @@
         "22": 1
       },
       "updatedAt": "2026-12-06T22:44:17+01:00"
+    },
+    "2026-12-07": {
+      "hours": {
+        "4": 1
+      },
+      "updatedAt": "2026-12-07T04:15:20+01:00"
     }
   },
   "last": {
-    "date": "2026-12-06",
-    "hour": 22,
+    "date": "2026-12-07",
+    "hour": 4,
     "connections": 1,
-    "recordedAt": "2026-12-06T22:44:17+01:00",
-    "nowplaying": "BUGGLES - Video Killed The Radio Star",
+    "recordedAt": "2026-12-07T04:15:20+01:00",
+    "nowplaying": "ONEREPUBLIC - Counting Stars",
     "reason": "scheduled"
   },
   "demo": false
