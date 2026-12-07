@@ -504,17 +504,18 @@
     },
     "2026-12-07": {
       "hours": {
-        "4": 1
+        "4": 1,
+        "15": 1
       },
-      "updatedAt": "2026-12-07T04:15:20+01:00"
+      "updatedAt": "2026-12-07T15:58:42+01:00"
     }
   },
   "last": {
     "date": "2026-12-07",
-    "hour": 4,
+    "hour": 15,
     "connections": 1,
-    "recordedAt": "2026-12-07T04:15:20+01:00",
-    "nowplaying": "ONEREPUBLIC - Counting Stars",
+    "recordedAt": "2026-12-07T15:58:42+01:00",
+    "nowplaying": "FRAH QUINTALE, NAYT & PRIMA STANZA A DESTRA - Anche Se Ti Amo",
     "reason": "scheduled"
   },
   "demo": false
