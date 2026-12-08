@@ -508,14 +508,20 @@
         "15": 1
       },
       "updatedAt": "2026-12-07T15:58:42+01:00"
+    },
+    "2026-12-08": {
+      "hours": {
+        "5": 1
+      },
+      "updatedAt": "2026-12-08T05:11:32+01:00"
     }
   },
   "last": {
-    "date": "2026-12-07",
-    "hour": 15,
+    "date": "2026-12-08",
+    "hour": 5,
     "connections": 1,
-    "recordedAt": "2026-12-07T15:58:42+01:00",
-    "nowplaying": "FRAH QUINTALE, NAYT & PRIMA STANZA A DESTRA - Anche Se Ti Amo",
+    "recordedAt": "2026-12-08T05:11:32+01:00",
+    "nowplaying": "ANGELINA MANGO - VITA DA ADULTI",
     "reason": "scheduled"
   },
   "demo": false
