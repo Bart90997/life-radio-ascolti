@@ -511,17 +511,18 @@
     },
     "2026-12-08": {
       "hours": {
-        "5": 1
+        "5": 1,
+        "17": 1
       },
-      "updatedAt": "2026-12-08T05:11:32+01:00"
+      "updatedAt": "2026-12-08T17:29:40+01:00"
     }
   },
   "last": {
     "date": "2026-12-08",
-    "hour": 5,
+    "hour": 17,
     "connections": 1,
-    "recordedAt": "2026-12-08T05:11:32+01:00",
-    "nowplaying": "ANGELINA MANGO - VITA DA ADULTI",
+    "recordedAt": "2026-12-08T17:29:40+01:00",
+    "nowplaying": "NU GENEA - People Of The Moon",
     "reason": "scheduled"
   },
   "demo": false
