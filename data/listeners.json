@@ -544,17 +544,18 @@
     },
     "2026-12-13": {
       "hours": {
-        "0": 0
+        "0": 0,
+        "14": 0
       },
-      "updatedAt": "2026-12-13T00:55:49+01:00"
+      "updatedAt": "2026-12-13T14:01:51+01:00"
     }
   },
   "last": {
     "date": "2026-12-13",
-    "hour": 0,
+    "hour": 14,
     "connections": 0,
-    "recordedAt": "2026-12-13T00:55:49+01:00",
-    "nowplaying": "BRITNEY SPEARS - Oops!... I Did It Again",
+    "recordedAt": "2026-12-13T14:01:51+01:00",
+    "nowplaying": "ZERO ASSOLUTO - Per Dimenticare",
     "reason": "scheduled"
   },
   "demo": false
