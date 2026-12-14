@@ -551,17 +551,18 @@
     },
     "2026-12-14": {
       "hours": {
-        "5": 0
+        "5": 0,
+        "23": 1
       },
-      "updatedAt": "2026-12-14T05:19:32+01:00"
+      "updatedAt": "2026-12-14T23:14:34+01:00"
     }
   },
   "last": {
     "date": "2026-12-14",
-    "hour": 5,
-    "connections": 0,
-    "recordedAt": "2026-12-14T05:19:32+01:00",
-    "nowplaying": "GIANNA NANNINI - Ricominciassimo",
+    "hour": 23,
+    "connections": 1,
+    "recordedAt": "2026-12-14T23:14:34+01:00",
+    "nowplaying": "ANASTASIO - Rosso Di Rabbia",
     "reason": "scheduled"
   },
   "demo": false
