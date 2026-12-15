@@ -555,14 +555,20 @@
         "23": 1
       },
       "updatedAt": "2026-12-14T23:14:34+01:00"
+    },
+    "2026-12-15": {
+      "hours": {
+        "17": 1
+      },
+      "updatedAt": "2026-12-15T17:37:53+01:00"
     }
   },
   "last": {
-    "date": "2026-12-14",
-    "hour": 23,
+    "date": "2026-12-15",
+    "hour": 17,
     "connections": 1,
-    "recordedAt": "2026-12-14T23:14:34+01:00",
-    "nowplaying": "ANASTASIO - Rosso Di Rabbia",
+    "recordedAt": "2026-12-15T17:37:53+01:00",
+    "nowplaying": "RAF - Sei La Piu' Bella Del Mondo",
     "reason": "scheduled"
   },
   "demo": false
