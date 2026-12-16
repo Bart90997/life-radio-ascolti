@@ -561,14 +561,20 @@
         "17": 1
       },
       "updatedAt": "2026-12-15T17:37:53+01:00"
+    },
+    "2026-12-16": {
+      "hours": {
+        "8": 2
+      },
+      "updatedAt": "2026-12-16T08:56:40+01:00"
     }
   },
   "last": {
-    "date": "2026-12-15",
-    "hour": 17,
-    "connections": 1,
-    "recordedAt": "2026-12-15T17:37:53+01:00",
-    "nowplaying": "RAF - Sei La Piu' Bella Del Mondo",
+    "date": "2026-12-16",
+    "hour": 8,
+    "connections": 2,
+    "recordedAt": "2026-12-16T08:56:40+01:00",
+    "nowplaying": "BRITNEY SPEARS - Baby One More Time",
     "reason": "scheduled"
   },
   "demo": false
