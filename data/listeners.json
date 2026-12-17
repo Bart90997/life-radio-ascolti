@@ -568,14 +568,20 @@
         "19": 2
       },
       "updatedAt": "2026-12-16T19:48:53+01:00"
+    },
+    "2026-12-17": {
+      "hours": {
+        "1": 2
+      },
+      "updatedAt": "2026-12-17T01:50:25+01:00"
     }
   },
   "last": {
-    "date": "2026-12-16",
-    "hour": 19,
+    "date": "2026-12-17",
+    "hour": 1,
     "connections": 2,
-    "recordedAt": "2026-12-16T19:48:53+01:00",
-    "nowplaying": "TEMPER CITY - Self Aware",
+    "recordedAt": "2026-12-17T01:50:25+01:00",
+    "nowplaying": "A1 X J1 - Latest Trends",
     "reason": "scheduled"
   },
   "demo": false
