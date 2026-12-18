@@ -583,17 +583,18 @@
         "0": 2,
         "5": 0,
         "12": 1,
-        "18": 1
+        "18": 1,
+        "22": 2
       },
-      "updatedAt": "2026-12-18T18:37:09+01:00"
+      "updatedAt": "2026-12-18T22:49:25+01:00"
     }
   },
   "last": {
     "date": "2026-12-18",
-    "hour": 18,
-    "connections": 1,
-    "recordedAt": "2026-12-18T18:37:09+01:00",
-    "nowplaying": "UMBERTO TOZZI - Gloria",
+    "hour": 22,
+    "connections": 2,
+    "recordedAt": "2026-12-18T22:49:25+01:00",
+    "nowplaying": "THE KOLORS - Rolling Stones",
     "reason": "scheduled"
   },
   "demo": false
