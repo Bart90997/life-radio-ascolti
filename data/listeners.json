@@ -582,17 +582,18 @@
       "hours": {
         "0": 2,
         "5": 0,
-        "12": 1
+        "12": 1,
+        "18": 1
       },
-      "updatedAt": "2026-12-18T12:05:31+01:00"
+      "updatedAt": "2026-12-18T18:37:09+01:00"
     }
   },
   "last": {
     "date": "2026-12-18",
-    "hour": 12,
+    "hour": 18,
     "connections": 1,
-    "recordedAt": "2026-12-18T12:05:31+01:00",
-    "nowplaying": "DUA LIPA - Love Again",
+    "recordedAt": "2026-12-18T18:37:09+01:00",
+    "nowplaying": "UMBERTO TOZZI - Gloria",
     "reason": "scheduled"
   },
   "demo": false
