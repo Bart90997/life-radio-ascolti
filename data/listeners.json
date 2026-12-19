@@ -590,17 +590,18 @@
     },
     "2026-12-19": {
       "hours": {
-        "2": 1
+        "2": 1,
+        "8": 1
       },
-      "updatedAt": "2026-12-19T02:08:18+01:00"
+      "updatedAt": "2026-12-19T08:41:55+01:00"
     }
   },
   "last": {
     "date": "2026-12-19",
-    "hour": 2,
+    "hour": 8,
     "connections": 1,
-    "recordedAt": "2026-12-19T02:08:18+01:00",
-    "nowplaying": "BACKSTREET BOYS - I Want It That Way",
+    "recordedAt": "2026-12-19T08:41:55+01:00",
+    "nowplaying": "MICHAEL JACKSON - Don't Stop 'Til You Get Enough",
     "reason": "scheduled"
   },
   "demo": false
