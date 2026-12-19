@@ -587,14 +587,20 @@
         "22": 2
       },
       "updatedAt": "2026-12-18T22:49:25+01:00"
+    },
+    "2026-12-19": {
+      "hours": {
+        "2": 1
+      },
+      "updatedAt": "2026-12-19T02:08:18+01:00"
     }
   },
   "last": {
-    "date": "2026-12-18",
-    "hour": 22,
-    "connections": 2,
-    "recordedAt": "2026-12-18T22:49:25+01:00",
-    "nowplaying": "THE KOLORS - Rolling Stones",
+    "date": "2026-12-19",
+    "hour": 2,
+    "connections": 1,
+    "recordedAt": "2026-12-19T02:08:18+01:00",
+    "nowplaying": "BACKSTREET BOYS - I Want It That Way",
     "reason": "scheduled"
   },
   "demo": false
