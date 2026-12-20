@@ -603,17 +603,18 @@
         "1": 1,
         "7": 1,
         "12": 1,
-        "18": 1
+        "18": 1,
+        "22": 1
       },
-      "updatedAt": "2026-12-20T18:07:42+01:00"
+      "updatedAt": "2026-12-20T22:24:04+01:00"
     }
   },
   "last": {
     "date": "2026-12-20",
-    "hour": 18,
+    "hour": 22,
     "connections": 1,
-    "recordedAt": "2026-12-20T18:07:42+01:00",
-    "nowplaying": "COLDPLAY - A Sky Full Of Stars",
+    "recordedAt": "2026-12-20T22:24:04+01:00",
+    "nowplaying": "ZUCCHERO - Diamante",
     "reason": "scheduled"
   },
   "demo": false
