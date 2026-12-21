@@ -610,17 +610,18 @@
     },
     "2026-12-21": {
       "hours": {
-        "2": 1
+        "2": 1,
+        "8": 1
       },
-      "updatedAt": "2026-12-21T02:03:23+01:00"
+      "updatedAt": "2026-12-21T08:07:44+01:00"
     }
   },
   "last": {
     "date": "2026-12-21",
-    "hour": 2,
+    "hour": 8,
     "connections": 1,
-    "recordedAt": "2026-12-21T02:03:23+01:00",
-    "nowplaying": "DITONELLAPIAGA - Businessman",
+    "recordedAt": "2026-12-21T08:07:44+01:00",
+    "nowplaying": "PINGUINI TATTICI NUCLEARI - NELLA BORSA DI ANNA",
     "reason": "scheduled"
   },
   "demo": false
