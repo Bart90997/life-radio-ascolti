@@ -620,17 +620,18 @@
       "hours": {
         "1": 1,
         "8": 1,
-        "16": 3
+        "16": 3,
+        "22": 1
       },
-      "updatedAt": "2026-12-22T16:43:50+01:00"
+      "updatedAt": "2026-12-22T22:21:10+01:00"
     }
   },
   "last": {
     "date": "2026-12-22",
-    "hour": 16,
-    "connections": 3,
-    "recordedAt": "2026-12-22T16:43:50+01:00",
-    "nowplaying": "OLIVIA RODRIGO - Drop Dead",
+    "hour": 22,
+    "connections": 1,
+    "recordedAt": "2026-12-22T22:21:10+01:00",
+    "nowplaying": "TOMMASO PARADISO - TORNARE A CASA",
     "reason": "scheduled"
   },
   "demo": false
