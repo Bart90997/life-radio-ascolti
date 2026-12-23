@@ -629,17 +629,18 @@
       "hours": {
         "3": 1,
         "9": 1,
-        "17": 2
+        "17": 2,
+        "22": 1
       },
-      "updatedAt": "2026-12-23T17:27:23+01:00"
+      "updatedAt": "2026-12-23T22:52:30+01:00"
     }
   },
   "last": {
     "date": "2026-12-23",
-    "hour": 17,
-    "connections": 2,
-    "recordedAt": "2026-12-23T17:27:23+01:00",
-    "nowplaying": "BANGLES - WALK LIKE AN EGYPTIAN",
+    "hour": 22,
+    "connections": 1,
+    "recordedAt": "2026-12-23T22:52:30+01:00",
+    "nowplaying": "FRAH QUINTALE - ARANCIATA",
     "reason": "scheduled"
   },
   "demo": false
