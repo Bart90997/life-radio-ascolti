@@ -628,17 +628,18 @@
     "2026-12-23": {
       "hours": {
         "3": 1,
-        "9": 1
+        "9": 1,
+        "17": 2
       },
-      "updatedAt": "2026-12-23T09:41:21+01:00"
+      "updatedAt": "2026-12-23T17:27:23+01:00"
     }
   },
   "last": {
     "date": "2026-12-23",
-    "hour": 9,
-    "connections": 1,
-    "recordedAt": "2026-12-23T09:41:21+01:00",
-    "nowplaying": "BELINDA CARLISLE - HEAVEN IS A PLACE ON EARTH",
+    "hour": 17,
+    "connections": 2,
+    "recordedAt": "2026-12-23T17:27:23+01:00",
+    "nowplaying": "BANGLES - WALK LIKE AN EGYPTIAN",
     "reason": "scheduled"
   },
   "demo": false
