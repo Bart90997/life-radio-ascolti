@@ -638,17 +638,18 @@
       "hours": {
         "3": 1,
         "11": 1,
-        "18": 1
+        "18": 1,
+        "23": 1
       },
-      "updatedAt": "2026-12-24T18:10:48+01:00"
+      "updatedAt": "2026-12-24T23:42:14+01:00"
     }
   },
   "last": {
     "date": "2026-12-24",
-    "hour": 18,
+    "hour": 23,
     "connections": 1,
-    "recordedAt": "2026-12-24T18:10:48+01:00",
-    "nowplaying": "AC/DC - HIGHWAY TO HELL",
+    "recordedAt": "2026-12-24T23:42:14+01:00",
+    "nowplaying": "MOLOKO - SING IT BACK",
     "reason": "scheduled"
   },
   "demo": false
