@@ -642,14 +642,20 @@
         "23": 1
       },
       "updatedAt": "2026-12-24T23:42:14+01:00"
+    },
+    "2026-12-25": {
+      "hours": {
+        "3": 1
+      },
+      "updatedAt": "2026-12-25T03:57:39+01:00"
     }
   },
   "last": {
-    "date": "2026-12-24",
-    "hour": 23,
+    "date": "2026-12-25",
+    "hour": 3,
     "connections": 1,
-    "recordedAt": "2026-12-24T23:42:14+01:00",
-    "nowplaying": "MOLOKO - SING IT BACK",
+    "recordedAt": "2026-12-25T03:57:39+01:00",
+    "nowplaying": "MIKA - STARDUST",
     "reason": "scheduled"
   },
   "demo": false
