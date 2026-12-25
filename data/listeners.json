@@ -646,17 +646,18 @@
     "2026-12-25": {
       "hours": {
         "3": 1,
-        "11": 1
+        "11": 1,
+        "18": 1
       },
-      "updatedAt": "2026-12-25T11:09:21+01:00"
+      "updatedAt": "2026-12-25T18:35:36+01:00"
     }
   },
   "last": {
     "date": "2026-12-25",
-    "hour": 11,
+    "hour": 18,
     "connections": 1,
-    "recordedAt": "2026-12-25T11:09:21+01:00",
-    "nowplaying": "SHAKIRA - WHENEVER WHEREVER",
+    "recordedAt": "2026-12-25T18:35:36+01:00",
+    "nowplaying": "PROSPA/CLOONEE/SYBIL - FREE YOUR MIND",
     "reason": "scheduled"
   },
   "demo": false
