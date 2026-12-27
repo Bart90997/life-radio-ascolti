@@ -664,17 +664,18 @@
     "2026-12-27": {
       "hours": {
         "1": 1,
-        "7": 1
+        "7": 1,
+        "15": 1
       },
-      "updatedAt": "2026-12-27T07:59:10+01:00"
+      "updatedAt": "2026-12-27T15:22:07+01:00"
     }
   },
   "last": {
     "date": "2026-12-27",
-    "hour": 7,
+    "hour": 15,
     "connections": 1,
-    "recordedAt": "2026-12-27T07:59:10+01:00",
-    "nowplaying": "TOPIC FT A7S - BREAKING ME",
+    "recordedAt": "2026-12-27T15:22:07+01:00",
+    "nowplaying": "GHALI - GOOD TIMES",
     "reason": "scheduled"
   },
   "demo": false
