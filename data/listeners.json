@@ -660,14 +660,20 @@
         "21": 1
       },
       "updatedAt": "2026-12-26T21:44:13+01:00"
+    },
+    "2026-12-27": {
+      "hours": {
+        "1": 1
+      },
+      "updatedAt": "2026-12-27T01:31:23+01:00"
     }
   },
   "last": {
-    "date": "2026-12-26",
-    "hour": 21,
+    "date": "2026-12-27",
+    "hour": 1,
     "connections": 1,
-    "recordedAt": "2026-12-26T21:44:13+01:00",
-    "nowplaying": "CIOFFI - CARMELA",
+    "recordedAt": "2026-12-27T01:31:23+01:00",
+    "nowplaying": "ISOLA DEGLI ARTISTI - SERENA BRANCALE - QUI CON ME (OFFICIAL VIDEO - SANREMO 2026)",
     "reason": "scheduled"
   },
   "demo": false
