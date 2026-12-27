@@ -669,14 +669,20 @@
         "20": 1
       },
       "updatedAt": "2026-12-27T20:34:05+01:00"
+    },
+    "2026-12-28": {
+      "hours": {
+        "0": 1
+      },
+      "updatedAt": "2026-12-28T00:39:07+01:00"
     }
   },
   "last": {
-    "date": "2026-12-27",
-    "hour": 20,
+    "date": "2026-12-28",
+    "hour": 0,
     "connections": 1,
-    "recordedAt": "2026-12-27T20:34:05+01:00",
-    "nowplaying": "AFRICA BAMBAATAA, UB_40 - RECKLESS",
+    "recordedAt": "2026-12-28T00:39:07+01:00",
+    "nowplaying": "ANNA - ANNA - VELENO (VISUAL)",
     "reason": "scheduled"
   },
   "demo": false
