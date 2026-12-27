@@ -663,17 +663,18 @@
     },
     "2026-12-27": {
       "hours": {
-        "1": 1
+        "1": 1,
+        "7": 1
       },
-      "updatedAt": "2026-12-27T01:31:23+01:00"
+      "updatedAt": "2026-12-27T07:59:10+01:00"
     }
   },
   "last": {
     "date": "2026-12-27",
-    "hour": 1,
+    "hour": 7,
     "connections": 1,
-    "recordedAt": "2026-12-27T01:31:23+01:00",
-    "nowplaying": "ISOLA DEGLI ARTISTI - SERENA BRANCALE - QUI CON ME (OFFICIAL VIDEO - SANREMO 2026)",
+    "recordedAt": "2026-12-27T07:59:10+01:00",
+    "nowplaying": "TOPIC FT A7S - BREAKING ME",
     "reason": "scheduled"
   },
   "demo": false
