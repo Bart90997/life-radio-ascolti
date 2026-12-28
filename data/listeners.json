@@ -673,17 +673,18 @@
     "2026-12-28": {
       "hours": {
         "0": 1,
-        "6": 1
+        "6": 1,
+        "17": 0
       },
-      "updatedAt": "2026-12-28T06:53:05+01:00"
+      "updatedAt": "2026-12-28T17:11:10+01:00"
     }
   },
   "last": {
     "date": "2026-12-28",
-    "hour": 6,
-    "connections": 1,
-    "recordedAt": "2026-12-28T06:53:05+01:00",
-    "nowplaying": "MOD�€ - LA NOTTE",
+    "hour": 17,
+    "connections": 0,
+    "recordedAt": "2026-12-28T17:11:10+01:00",
+    "nowplaying": null,
     "reason": "scheduled"
   },
   "demo": false
