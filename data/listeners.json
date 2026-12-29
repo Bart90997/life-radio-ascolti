@@ -682,17 +682,18 @@
       "hours": {
         "1": 0,
         "9": 0,
-        "17": 2
+        "17": 2,
+        "23": 0
       },
-      "updatedAt": "2026-12-29T17:25:29+01:00"
+      "updatedAt": "2026-12-29T23:39:06+01:00"
     }
   },
   "last": {
     "date": "2026-12-29",
-    "hour": 17,
-    "connections": 2,
-    "recordedAt": "2026-12-29T17:25:29+01:00",
-    "nowplaying": "THE KOLORS - LA COSA GIUSTA",
+    "hour": 23,
+    "connections": 0,
+    "recordedAt": "2026-12-29T23:39:06+01:00",
+    "nowplaying": "CREATIVE CHAOS - MADONNA & SABRINA CARPENTER - BRING YOUR LOVE (LYRICS)",
     "reason": "scheduled"
   },
   "demo": false
