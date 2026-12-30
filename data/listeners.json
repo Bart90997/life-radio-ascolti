@@ -686,14 +686,20 @@
         "23": 0
       },
       "updatedAt": "2026-12-29T23:39:06+01:00"
+    },
+    "2026-12-30": {
+      "hours": {
+        "4": 1
+      },
+      "updatedAt": "2026-12-30T04:24:14+01:00"
     }
   },
   "last": {
-    "date": "2026-12-29",
-    "hour": 23,
-    "connections": 0,
-    "recordedAt": "2026-12-29T23:39:06+01:00",
-    "nowplaying": "CREATIVE CHAOS - MADONNA & SABRINA CARPENTER - BRING YOUR LOVE (LYRICS)",
+    "date": "2026-12-30",
+    "hour": 4,
+    "connections": 1,
+    "recordedAt": "2026-12-30T04:24:14+01:00",
+    "nowplaying": "MAJOR LAZER FEAT. MO AND DJ SN - LEAN ON",
     "reason": "scheduled"
   },
   "demo": false
