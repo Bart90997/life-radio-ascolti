@@ -690,17 +690,18 @@
     "2026-12-30": {
       "hours": {
         "4": 1,
-        "12": 2
+        "12": 2,
+        "20": 0
       },
-      "updatedAt": "2026-12-30T12:43:01+01:00"
+      "updatedAt": "2026-12-30T20:20:39+01:00"
     }
   },
   "last": {
     "date": "2026-12-30",
-    "hour": 12,
-    "connections": 2,
-    "recordedAt": "2026-12-30T12:43:01+01:00",
-    "nowplaying": "ANNA - ANNA - VELENO (VISUAL)",
+    "hour": 20,
+    "connections": 0,
+    "recordedAt": "2026-12-30T20:20:39+01:00",
+    "nowplaying": "KAMRAD - HUG YOURSELF",
     "reason": "scheduled"
   },
   "demo": false
