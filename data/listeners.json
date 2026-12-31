@@ -694,14 +694,20 @@
         "20": 0
       },
       "updatedAt": "2026-12-30T20:20:39+01:00"
+    },
+    "2026-12-31": {
+      "hours": {
+        "1": 1
+      },
+      "updatedAt": "2026-12-31T01:57:45+01:00"
     }
   },
   "last": {
-    "date": "2026-12-30",
-    "hour": 20,
-    "connections": 0,
-    "recordedAt": "2026-12-30T20:20:39+01:00",
-    "nowplaying": "KAMRAD - HUG YOURSELF",
+    "date": "2026-12-31",
+    "hour": 1,
+    "connections": 1,
+    "recordedAt": "2026-12-31T01:57:45+01:00",
+    "nowplaying": "RAFFAELLA CARR�€ - PEDRO",
     "reason": "scheduled"
   },
   "demo": false
