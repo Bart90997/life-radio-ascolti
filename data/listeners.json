@@ -698,17 +698,18 @@
     "2026-12-31": {
       "hours": {
         "1": 1,
-        "8": 1
+        "8": 1,
+        "17": 0
       },
-      "updatedAt": "2026-12-31T08:50:10+01:00"
+      "updatedAt": "2026-12-31T17:13:54+01:00"
     }
   },
   "last": {
     "date": "2026-12-31",
-    "hour": 8,
-    "connections": 1,
-    "recordedAt": "2026-12-31T08:50:10+01:00",
-    "nowplaying": "ADAM PORT - MOVE",
+    "hour": 17,
+    "connections": 0,
+    "recordedAt": "2026-12-31T17:13:54+01:00",
+    "nowplaying": "CRYSTAL WATERS - GYPSY WOMAN (SHE'S HOMELESS) (LA DA DEE LA DA DA) - RADIO ED",
     "reason": "scheduled"
   },
   "demo": false
