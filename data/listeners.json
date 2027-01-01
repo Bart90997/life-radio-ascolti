@@ -703,14 +703,20 @@
         "23": 1
       },
       "updatedAt": "2026-12-31T23:34:42+01:00"
+    },
+    "2027-01-01": {
+      "hours": {
+        "4": 1
+      },
+      "updatedAt": "2027-01-01T04:41:35+01:00"
     }
   },
   "last": {
-    "date": "2026-12-31",
-    "hour": 23,
+    "date": "2027-01-01",
+    "hour": 4,
     "connections": 1,
-    "recordedAt": "2026-12-31T23:34:42+01:00",
-    "nowplaying": "SHAKIRA/BURNA BOY - DAI DAI",
+    "recordedAt": "2027-01-01T04:41:35+01:00",
+    "nowplaying": "ROSA CHEMICAL - ROSA CHEMICAL - MAMMAM�Œ",
     "reason": "scheduled"
   },
   "demo": false
