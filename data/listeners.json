@@ -706,16 +706,17 @@
     },
     "2027-01-01": {
       "hours": {
-        "4": 1
+        "4": 1,
+        "13": 1
       },
-      "updatedAt": "2027-01-01T04:41:35+01:00"
+      "updatedAt": "2027-01-01T13:29:38+01:00"
     }
   },
   "last": {
     "date": "2027-01-01",
-    "hour": 4,
+    "hour": 13,
     "connections": 1,
-    "recordedAt": "2027-01-01T04:41:35+01:00",
+    "recordedAt": "2027-01-01T13:29:38+01:00",
     "nowplaying": "ROSA CHEMICAL - ROSA CHEMICAL - MAMMAM�Œ",
     "reason": "scheduled"
   },
